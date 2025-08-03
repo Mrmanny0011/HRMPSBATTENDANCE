@@ -1,0 +1,57 @@
+:root {
+  --primarycolor: rgb(57, 66, 244);
+  /* --primarycolor:  rgb(13, 233, 5); */
+  --secondarycolor: rgb(124, 124, 124);
+  /* background-color: rgb(244, 69, 69); */
+}
+
+.datatable {
+  margin: 5rem;
+  margin-top: 5rem;
+  /* border-style: groove; */
+  /* background-color: rgb(94, 159, 245); */
+}
+
+/* FOR DATATABLES PLUGIN */
+
+.page-item.active .page-link {
+  color: #fff !important;
+  background-color: var(--primarycolor) !important;
+  border-color: var(--primarycolor) !important;
+}
+
+.page-link {
+  font-weight: bold;
+  color: var(--primarycolor) !important;
+  background-color: #fff !important;
+  border: 1px solid #dee2e6 !important;
+}
+
+.page-link:hover {
+  color: #fff !important;
+  background-color: var(--primarycolor) !important;
+  border-color: var(--primarycolor) !important;
+}
+
+.dataTables_length,
+.dataTables_length select {
+  width: 60px;
+  font-size: 15px;
+  text-align: left;
+}
+
+select.custom-select.custom-select-sm.form-control.form-control-sm {
+  width: 50px;
+}
+
+#refreshtable {
+  background-color: white;
+  color: var(--primarycolor) !important;
+  font-weight: bolder;
+  border-color: rgb(165, 160, 160);
+}
+
+table.dataTable thead {
+  background-color: #1106ef !important; /* Orange */
+  color: white !important;
+}

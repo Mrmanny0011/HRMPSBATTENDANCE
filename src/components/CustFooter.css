@@ -1,0 +1,25 @@
+.Footer p {
+  font-size: 15px;
+  text-align: center;
+  color: var(--secondarycolor);
+  border-top: solid;
+  border-width: 1px;
+  padding: 5px;
+  font-style: oblique;
+  margin-top: 25px;
+  font-weight: bolder;
+}
+
+.Footer .Img-Wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.Footer .Img-Wrap .Img1 {
+  width: 110px;
+  height: 125px;
+}
+.Footer .Img-Wrap .Img2 {
+  width: 100px;
+  height: 100px;
+}
