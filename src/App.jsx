@@ -4,8 +4,15 @@ import FooterComponent from "./components/CustFooter";
 
 function App() {
   return (
-    <div ClassName="App">
-      <h1>CITY GOVERNMENT OF PUERTO PRINCESA - PLANTILLA DATA</h1>
+    <div className="App">
+      <h1>HRMPSB ATTENDANCE</h1>
+      <div className="date-selector">
+        <label for="date">Select Date: </label>
+        <input type="date" id="date" name="date" required />
+        <button id="refreshBtn" className="refresh-btn">
+          🔄 Refresh
+        </button>
+      </div>
       <DataTableComponent />
       <FooterComponent />
     </div>
