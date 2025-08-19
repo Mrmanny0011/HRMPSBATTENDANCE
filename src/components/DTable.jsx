@@ -36,6 +36,8 @@ const DataTableComponent = () => {
     let table = $(tableRef.current).DataTable({
       // processing: true,
       // serverSide: true,
+      // scrollX: true,
+
       ajax: {
         url: "http://172.16.100.254/ATTENDANCEPSB/PHP/attendanceview.php", // Replace with your API
         type: "GET",
