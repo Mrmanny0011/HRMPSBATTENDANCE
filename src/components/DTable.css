@@ -1,20 +1,11 @@
-:root {
-  --primarycolor: rgb(57, 66, 244);
-  /* --primarycolor:  rgb(13, 233, 5); */
-  --secondarycolor: rgb(124, 124, 124);
-  /* background-color: rgb(244, 69, 69); */
-}
-
 .datatable {
-  margin: 5rem;
-  margin-top: 5rem;
+  /* margin: 5rem;
+  margin-top: 5rem; */
   /* overflow-x: auto; 
   overflow-y: hidden;
   max-width: 100%; */
 }
-
 /* FOR DATATABLES PLUGIN */
-
 .page-item.active .page-link {
   color: #fff !important;
   background-color: var(--primarycolor) !important;
@@ -53,7 +44,7 @@ select.custom-select.custom-select-sm.form-control.form-control-sm {
 }
 
 table.dataTable thead {
-  background-color: #1106ef !important; /* Orange */
+  background-color: var(--primarycolor) !important; /* Orange */
   color: white !important;
 }
 
@@ -122,6 +113,13 @@ input:checked + .slider:before {
 }
 
 @media (max-width: 360px) {
+  .datatable {
+    transform: scale(0.6);
+    /* transform-origin: top left; */
+    /* margin-left: 18rem; */
+    margin-top: 0;
+  }
+
   .swal2-popup {
     width: 90% !important; /* fit screen width */
     font-size: 14px; /* shrink text a little */

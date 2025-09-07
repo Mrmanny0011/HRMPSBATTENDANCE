@@ -3,11 +3,10 @@ import React, { useEffect, useRef } from "react";
 import $ from "jquery";
 import Swal from "sweetalert2";
 //styles
-import "datatables.net-dt";
-// import "datatables.net-responsive-dt/css/responsive.dataTables.css";
-import "datatables.net-dt/css/dataTables.dataTables.css";
-// import "datatables.net-bs5/css/dataTables.bootstrap5.css";
-// import "datatables.net-bs5";
+import "datatables.net-bs5";
+import "datatables.net-responsive-bs5";
+import "datatables.net-bs5/css/dataTables.bootstrap5.min.css";
+import "datatables.net-responsive-bs5/css/responsive.bootstrap5.min.css";
 
 const DataTableComponent = () => {
   const tableRef = useRef(null);
@@ -37,6 +36,7 @@ const DataTableComponent = () => {
       // processing: true,
       // serverSide: true,
       // scrollX: true,
+      responsive: true,
 
       ajax: {
         url: "http://172.16.100.254/ATTENDANCEPSB/PHP/attendanceview.php", // Replace with your API

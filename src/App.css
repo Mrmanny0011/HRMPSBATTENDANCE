@@ -1,5 +1,15 @@
 :root {
-  /* background-color: rgb(199, 201, 230); */
+  --primarycolor: rgb(57, 66, 244);
+  /* --primarycolor:  rgb(13, 233, 5); */
+  --secondarycolor: rgb(124, 124, 124);
+  /* background-color: rgb(244, 69, 69); */
+}
+
+.App {
+  max-width: 1200px; /* keeps layout centered */
+  margin: 0px;
+  padding: 1rem;
+  text-align: center;
 }
 
 h1 {
@@ -21,11 +31,12 @@ body {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   background: #f4f6f9;
   color: #2c3e50;
-  min-height: 100vh;
+  min-height: 85vh;
   display: flex;
+  flex-direction: column;
   justify-content: center;
-  align-items: flex-start;
-  padding: 40px 15px;
+  align-items: center;
+  padding: 5px 5px;
 }
 
 /* ===== Container Card ===== */
@@ -42,13 +53,16 @@ body {
 
 /* ===== Header ===== */
 h1 {
-  font-size: 40px;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+
+  /* font-size: 40px;
   font-weight: 700;
   margin-bottom: 25px;
   color: #34495e;
   letter-spacing: 1px;
   border-bottom: 2px solid #3498db;
-  padding-bottom: 10px;
+  padding-bottom: 10px; */
 }
 
 /* ===== Date Picker ===== */
@@ -96,24 +110,33 @@ input[type="date"]:focus {
 
 .date-selector {
   display: flex;
+  flex-wrap: wrap;
   align-items: center; /* vertically center */
   justify-content: center; /* horizontally center */
-  gap: 10px; /* space between label and input */
-  margin: 20px auto; /* add spacing and center in parent */
-  text-align: center;
+  gap: 0.5rem; /* space between label and input */
+  margin-bottom: 1.5rem;
+
+  /* margin: 20px auto; /* add spacing and center in parent */
+  /* text-align: center; */
+}
+
+.date-selector input[type="date"] {
+  padding: 0.4rem;
+  font-size: 1rem;
 }
 
 .refresh-btn {
   display: inline-flex;
-  align-items: center;
-  justify-content: center;
+  /* align-items: center;
+  justify-content: center; */
+  padding: 0.4rem 0.8rem;
   gap: 6px; /* space between icon and text */
   background: linear-gradient(135deg, #4facfe, #00f2fe);
   color: #fff;
   border: none;
-  padding: 8px 16px;
-  border-radius: 8px;
-  font-size: 14px;
+  /* padding: 8px 16px; */
+  border-radius: 6px;
+  font-size: 1rem;
   font-weight: 600;
   cursor: pointer;
   transition: transform 0.2s, box-shadow 0.2s, background 0.3s;
@@ -137,19 +160,34 @@ input[type="date"]:focus {
   fill: #fff;
 }
 
+/* 📱 Mobile adjustments */
+
 @media (max-width: 360px) {
   .App {
-    margin: 1rem; /* smaller margin */
     margin-top: 1rem;
-    margin-left: 22rem; /* center horizontally */
-    margin-right: auto; /* center horizontally */
+    /* margin-left: 25rem; */
+    /* margin-right: auto;  */
     padding: 0rem; /* breathing space inside */
-    max-width: 100%; /* prevent overflowing */
+
+    max-width: 100%;
     overflow-x: auto; /* allow horizontal scroll if needed */
     -webkit-overflow-scrolling: touch; /* smooth scroll on mobile */
+  }
 
-    /* Zoom out effect */
-    transform: scale(0.6); /* 90% size */
-    transform-origin: top left;
+  h1 {
+    font-size: 1.4rem;
+  }
+
+  .date-selector {
+    flex-direction: column; /* stack label, input, and button */
+    align-items: center;
+  }
+
+  .date-selector input[type="date"],
+  .refresh-btn {
+    width: 50%;
+    display: flex;
+    justify-content: center; /* horizontal center */
+    align-items: center;
   }
 }

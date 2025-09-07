@@ -7,8 +7,8 @@ const CustFooter = () => {
   return (
     <div Class="Footer">
       <p>
-        Human Resource Management Office - City Government of Puerto Princesa{" "}
-        <br></br> All right Reserved {year}
+        Human Resource Management Office <br></br> City Government of Puerto
+        Princesa <br></br> All right Reserved {year}
       </p>
 
       <div class="Img-Wrap">
