@@ -43,9 +43,9 @@ select.custom-select.custom-select-sm.form-control.form-control-sm {
   border-color: rgb(165, 160, 160);
 }
 
-table.dataTable thead {
+table.dataTable thead th {
   background-color: var(--primarycolor) !important; /* Orange */
-  color: white !important;
+  color: rgb(255, 255, 255) !important;
 }
 
 /* table.dataTable {
@@ -114,10 +114,10 @@ input:checked + .slider:before {
 
 @media (max-width: 360px) {
   .datatable {
-    transform: scale(0.6);
-    /* transform-origin: top left; */
-    /* margin-left: 18rem; */
-    margin-top: 0;
+    /* transform: scale(0.6);
+
+    margin-left: 0;
+    margin-top: 0; */
   }
 
   .swal2-popup {

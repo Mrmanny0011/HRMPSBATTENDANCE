@@ -18,9 +18,16 @@
   flex-wrap: wrap; /* allow wrapping on small screens */
 }
 
-.Img-Wrap img {
+.Img1 {
   width: 120px;
   height: 120px;
+  object-fit: contain;
+  border-radius: 8px; /* optional: rounded background */
+}
+
+.Img2 {
+  width: 87px;
+  height: 87px;
   object-fit: contain;
   border-radius: 8px; /* optional: rounded background */
 }
@@ -35,9 +42,5 @@
   .Img-Wrap {
     flex-direction: row; /* stack logos vertically */
     gap: 0.5rem;
-  }
-
-  .Img-Wrap img {
-    max-width: 80px;
   }
 }

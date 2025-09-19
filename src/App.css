@@ -35,7 +35,7 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  align-items: center;
+  align-items: left;
   padding: 5px 5px;
 }
 
@@ -168,14 +168,10 @@ input[type="date"]:focus {
     /* margin-left: 25rem; */
     /* margin-right: auto;  */
     padding: 0rem; /* breathing space inside */
-
+    align-items: left;
     max-width: 100%;
     overflow-x: auto; /* allow horizontal scroll if needed */
     -webkit-overflow-scrolling: touch; /* smooth scroll on mobile */
-  }
-
-  h1 {
-    font-size: 1.4rem;
   }
 
   .date-selector {
@@ -185,7 +181,7 @@ input[type="date"]:focus {
 
   .date-selector input[type="date"],
   .refresh-btn {
-    width: 50%;
+    /* width: 50%; */
     display: flex;
     justify-content: center; /* horizontal center */
     align-items: center;

@@ -11,8 +11,8 @@
   },
   "dependencies": {
     "bootstrap": "^5.3.3",
-    "datatables.net": "^2.3.3",
-    "datatables.net-bs5": "^2.3.3",
+    "datatables.net": "^2.3.4",
+    "datatables.net-bs5": "^2.3.4",
     "datatables.net-dt": "^2.2.2",
     "datatables.net-react": "^1.0.0",
     "datatables.net-responsive": "^3.0.6",
@@ -21,7 +21,7 @@
     "jquery": "^3.7.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "sweetalert2": "^11.22.4",
+    "sweetalert2": "^11.23.0",
     "sweetalert2-react-content": "^5.1.0"
   },
   "devDependencies": {

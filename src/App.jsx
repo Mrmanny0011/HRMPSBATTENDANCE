@@ -1,3 +1,4 @@
+import "bootstrap/dist/css/bootstrap.min.css";
 import "./App.css";
 import DataTableComponent from "./components/DTable";
 import FooterComponent from "./components/CustFooter";
